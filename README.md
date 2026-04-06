@@ -1,2 +1,3 @@
-# OP-Auto-Clicker
-為了不干擾目標程式的運行，該工具採用**全域熱鍵監聽（Global Hotkey Listening）**技術。即使主程式處於背景或最小化狀態，使用者仍可透過自定義的快捷鍵（如 F6）即時啟動或停止自動點擊序列。
+點擊間距設定範圍 0 ~ 5000
+開始停止點擊熱鍵（HotKeys）全鍵盤支持
+本程式使用 Qt公司（The Qt Company）官方發佈的 Python 綁定庫 PySide6 所編寫。
